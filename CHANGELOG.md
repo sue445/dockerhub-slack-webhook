@@ -1,5 +1,12 @@
 # Unreleased
-[full changelog](http://github.com/sue445/dockerhub-slack-webhook/compare/1.0.18...main)
+[full changelog](http://github.com/sue445/dockerhub-slack-webhook/compare/1.1.0...main)
+
+# [1.1.0](https://github.com/sue445/dockerhub-slack-webhook/releases/tag/1.1.0)
+[full changelog](http://github.com/sue445/dockerhub-slack-webhook/compare/1.0.18...1.1.0)
+
+* Migrate to distroless
+  * https://github.com/sue445/dockerhub-slack-webhook/pull/926
+* Update dependencies
 
 # [1.0.18](https://github.com/sue445/dockerhub-slack-webhook/releases/tag/1.0.18)
 [full changelog](http://github.com/sue445/dockerhub-slack-webhook/compare/1.0.17...1.0.18)
