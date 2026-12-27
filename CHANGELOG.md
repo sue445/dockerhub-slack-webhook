@@ -1,5 +1,12 @@
 # Unreleased
-[full changelog](http://github.com/sue445/dockerhub-slack-webhook/compare/1.1.0...main)
+[full changelog](http://github.com/sue445/dockerhub-slack-webhook/compare/1.1.1...main)
+
+# [1.1.1](https://github.com/sue445/dockerhub-slack-webhook/releases/tag/1.1.1)
+[full changelog](http://github.com/sue445/dockerhub-slack-webhook/compare/1.1.0...1.1.1)
+
+* Upgrade to Ruby 4.1 :gem:
+  * https://github.com/sue445/dockerhub-slack-webhook/pull/935
+* Update dependencies
 
 # [1.1.0](https://github.com/sue445/dockerhub-slack-webhook/releases/tag/1.1.0)
 [full changelog](http://github.com/sue445/dockerhub-slack-webhook/compare/1.0.18...1.1.0)
