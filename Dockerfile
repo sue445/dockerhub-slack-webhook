@@ -1,4 +1,4 @@
-ARG RUBY_VERSION=4.0.10
+ARG RUBY_VERSION=4.1
 
 FROM gcr.io/distroless/cc-debian13 AS runtime
 
